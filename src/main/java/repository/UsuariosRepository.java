@@ -68,6 +68,7 @@ public class UsuariosRepository {
     public void eliminarUsuarios(Usuarios usuarios){
         String sql = "DELETE FROM USUARIOS WHERE ID = ?";
 
+        
         try (Connection conneccion = Conexion.getConnection();
             PreparedStatement preparedStatement = conneccion.prepareStatement(sql)){
 
